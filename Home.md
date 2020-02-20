@@ -38,4 +38,6 @@ User: content creator
 
 This is a frontend application with a rich text editor that allows editors to read, add, edit, and remove content which will be consumed by readers. 
 
+We may use the [CKEditor](https://ckeditor.com/) WYSIWYG component for rich text editing. 
+
 This application should have `GET`, `POST`, `PATCH`, and `DELETE` access to the resource endpoints.
