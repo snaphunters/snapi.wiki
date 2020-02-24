@@ -16,6 +16,16 @@ There are various proprietary and open source solutions available for knowledge 
 
 Snaphunt has done extensive research on using alternative software solutions and have concluded that building their own platform would better fit their needs. 
 
+## Personas
+
+### Wilson, Technical Writer
+
+Wilson is a technical writer who will add content to the Help Center. He is familiar with using a WYSIWYG editor to add content.
+
+### Daphne, Developer for Help Center
+
+Daphne is a developer who works on the Help Center.
+
 ## Project components
 
 The Snapi project consists of three parts:
