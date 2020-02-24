@@ -6,9 +6,15 @@ Snaphunt is a predictive hiring platform that finds and matches talent to jobs f
 
 ## Objectives
 
-Create a content management system for a new Help Center module that will enable Snaphunt users to quickly find detailed explanations of the platform’s features. 
+Create a knowledge management system for a new Help Center module that will enable Snaphunt users to quickly find detailed guides of the platform’s features. 
 
 The purpose of the Help Center Management Tool (HCMT) is to facilitate **content creators** in creating standardized content and make this content available to **content consumers** in the same standardized format as it was created. 
+
+## Alternatives
+
+There are various proprietary and open source solutions available for knowledge management software. Some examples include, [Helpjuice](https://helpjuice.com/pricing), [Zendesk](https://www.zendesk.com/), [eXo](https://www.exoplatform.com/).
+
+Snaphunt has done extensive research on using alternative software solutions and have concluded that building their own platform would better fit their needs. 
 
 ## Project components
 
