@@ -58,4 +58,6 @@ This is a frontend application with a rich text editor that allows editors to re
 
 We may use the [CKEditor](https://ckeditor.com/) WYSIWYG component for rich text editing. The inline editor mode should be used in this project.
 
+Link to the editor page UI: https://snaphunt-my.sharepoint.com/:b:/p/gaurav_sharma/EbtKOuj6NWNKm4BbPpShR9wBeTChpqtVt83ZIj5p9b7rlA?e=kUlWSO
+
 This application should have `GET`, `POST`, `PATCH`, and `DELETE` access to the resource endpoints.
