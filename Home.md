@@ -40,6 +40,8 @@ A RESTful API service that is able to serve both content creators and content co
 
 This service must be able to limit access to its API given the types of users accessing its endpoints. In general, content consumers should have read-only access to these resources, while content creators should have the ability to read, add, edit, and remove resources where necessary. 
 
+For content consumers, APIs should be designed such that content can be filtered depending on input criteria. For eg, retrieve a list of all categories with their associated topics only, retrieve all topics, subtopics and content within one or more categories etc.
+
 ### Reader 
 
 User: content consumer
@@ -54,6 +56,6 @@ User: content creator
 
 This is a frontend application with a rich text editor that allows editors to read, add, edit, and remove content which will be consumed by readers. 
 
-We may use the [CKEditor](https://ckeditor.com/) WYSIWYG component for rich text editing. 
+We may use the [CKEditor](https://ckeditor.com/) WYSIWYG component for rich text editing. The inline editor mode should be used in this project.
 
 This application should have `GET`, `POST`, `PATCH`, and `DELETE` access to the resource endpoints.
