@@ -1,2 +1,2 @@
 ***
-Copyright Snaphunt © | All rights reserved ®
+Copyright Snaphunt © | All rights reserved 
